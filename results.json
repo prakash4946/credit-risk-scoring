@@ -1,0 +1,128 @@
+{
+  "data": "synthetic (generated in src/data.py, seed=42); group is not a model feature",
+  "n_total": 6000,
+  "n_train": 4501,
+  "n_test": 1499,
+  "default_rate_test": 0.1875,
+  "features": [
+    "annual_income_k",
+    "debt_to_income",
+    "credit_history_years",
+    "utilization",
+    "past_delinquencies",
+    "employment_years",
+    "loan_amount_k",
+    "savings_k",
+    "age",
+    "loan_to_income",
+    "savings_months_of_income",
+    "dti_x_utilization",
+    "thin_file",
+    "log_income"
+  ],
+  "n_stumps": 220,
+  "train_log_loss_first": 0.4806,
+  "train_log_loss_last": 0.4154,
+  "test_roc_auc": 0.7459,
+  "test_brier_score": 0.132,
+  "test_ece_10_bins": 0.0256,
+  "calibration_bins": [
+    {
+      "bin": "0.0-0.1",
+      "count": 342,
+      "mean_predicted": 0.0725,
+      "observed_default_rate": 0.0556
+    },
+    {
+      "bin": "0.1-0.2",
+      "count": 622,
+      "mean_predicted": 0.1429,
+      "observed_default_rate": 0.1206
+    },
+    {
+      "bin": "0.2-0.3",
+      "count": 271,
+      "mean_predicted": 0.2444,
+      "observed_default_rate": 0.2583
+    },
+    {
+      "bin": "0.3-0.4",
+      "count": 132,
+      "mean_predicted": 0.3471,
+      "observed_default_rate": 0.3409
+    },
+    {
+      "bin": "0.4-0.5",
+      "count": 79,
+      "mean_predicted": 0.4412,
+      "observed_default_rate": 0.5443
+    },
+    {
+      "bin": "0.5-0.6",
+      "count": 36,
+      "mean_predicted": 0.5477,
+      "observed_default_rate": 0.4444
+    },
+    {
+      "bin": "0.6-0.7",
+      "count": 10,
+      "mean_predicted": 0.6532,
+      "observed_default_rate": 0.6
+    },
+    {
+      "bin": "0.7-0.8",
+      "count": 5,
+      "mean_predicted": 0.7366,
+      "observed_default_rate": 1.0
+    },
+    {
+      "bin": "0.8-0.9",
+      "count": 2,
+      "mean_predicted": 0.8169,
+      "observed_default_rate": 1.0
+    }
+  ],
+  "fairness_approval": {
+    "threshold": 0.3,
+    "by_group": {
+      "A": {
+        "n": 827,
+        "approval_rate": 0.8428
+      },
+      "B": {
+        "n": 672,
+        "approval_rate": 0.8006
+      }
+    },
+    "approval_rate_difference": 0.0422,
+    "approval_rate_ratio_min_over_max": 0.9499
+  },
+  "actual_default_rate_approved": 0.1328,
+  "actual_default_rate_declined": 0.4432,
+  "feature_importance": [
+    {
+      "feature": "past_delinquencies",
+      "importance": 0.2565
+    },
+    {
+      "feature": "dti_x_utilization",
+      "importance": 0.2102
+    },
+    {
+      "feature": "credit_history_years",
+      "importance": 0.1416
+    },
+    {
+      "feature": "annual_income_k",
+      "importance": 0.0985
+    },
+    {
+      "feature": "employment_years",
+      "importance": 0.0844
+    },
+    {
+      "feature": "debt_to_income",
+      "importance": 0.0832
+    }
+  ]
+}
